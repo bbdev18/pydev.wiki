@@ -6,7 +6,7 @@ Environment:
 - Python Version: 3.6.0
 - IDE: Sublime 3.2.2
 
-This is a simple program that outputs the PC memory and CPU usage. We will be using two libraries that is `psutil` and `time`.
+This is a simple program that outputs the PC memory and CPU usage and is useful for system monitoring. We will be using two libraries that is `psutil` and `time`. 
 - `psutil`: _Cross-platform lib for process and system monitoring in Python._
 - `time`: _Conversion of given time input into proper format._
 
@@ -30,6 +30,10 @@ PC Memory & CPU Usage
 ```
 
 ## Code
+
+The code below shows the output described in the previous section. We are importing `psutil` and `time` first. Then we are just printing
+out header information in the form of _"PC Memory & CPU Usage"_. Then we create a `for` loop that runs 10 times using the `range` function.
+In the `for` loop we use the `psutil` libraries and use two of its methods: `psutil.virtual_memory()` and `psutil.cpu_percent(interval=1)` to store the instance of those values and then print them out. The method `time.sleep(0.1)` is just used to add 100ms delay in the `for` loop. 
 
 ```python
 import psutil

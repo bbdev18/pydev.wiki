@@ -1,11 +1,6 @@
 # View PC Memory & CPU Usage:
 
 ## Overview
-Environment: 
-- OS: Windows 10, 
-- Python Version: 3.6.0
-- IDE: Sublime 3.2.2
-
 This is a simple program that outputs the PC memory and CPU usage and is useful for system monitoring. We will be using two libraries that is `psutil` and `time`. 
 - `psutil`: _Cross-platform lib for process and system monitoring in Python._
 - `time`: _Conversion of given time input into proper format._

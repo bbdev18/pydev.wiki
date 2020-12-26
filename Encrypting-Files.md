@@ -5,16 +5,24 @@ This is a really useful way to encrypt files. Assuming you have a pdf called tes
 
 ```python
 
-from PyPDF2 import PdfFileReader, PdfFileWriter
-with open("test.pdf", "rb") as in_file:
-    input_pdf = PdfFileReader(in_file)
-
-output_pdf = PdfFileWriter()
-output_pdf.appendPagesFromReader(input_pdf)
-output_pdf.encrypt("12345")
-
-with open("output.pdf", "wb") as out_file:
-        output_pdf.write(out_file)
+#https://stackoverflow.com/questions/43475295/encrypt-pdfs-in-python
+import PyPDF2
+pdfFile = open('test.pdf', 'rb')
+# Create reader and writer object
+pdfReader = PyPDF2.PdfFileReader(pdfFile)
+pdfWriter = PyPDF2.PdfFileWriter()
+# Add all pages to writer (accepted answer results into blank pages)
+for pageNum in range(pdfReader.numPages):
+    pdfWriter.addPage(pdfReader.getPage(pageNum))
+# Encrypt with your password
+pdfWriter.encrypt('12345')
+# Write it to an output file. (you can delete unencrypted version now)
+resultPdf = open('test_enc.pdf', 'wb')
+print('test1')
+pdfWriter.write(resultPdf)
+print('test2')
+resultPdf.close()
+print('test3')
 ```
 
 ## Text encoding

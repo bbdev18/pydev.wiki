@@ -39,3 +39,5 @@ And adding values to a list using `append` for example:
   
 
 # List comprehension
+
+This is a super useful feature of lists and very pythonic:

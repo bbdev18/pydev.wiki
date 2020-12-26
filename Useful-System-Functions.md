@@ -45,3 +45,18 @@ for i in range(10):
 	time.sleep(0.1)
 ```
 
+# Date & Time
+
+For the date and time we need the following libraries shown in the code below. To access certain values we use list slicing.
+
+## Code
+```python
+from datetime import datetime
+from datetime import *
+
+from time import *
+
+print(str(datetime.now())[:])
+
+print(str(datetime.now())[10:19])
+```

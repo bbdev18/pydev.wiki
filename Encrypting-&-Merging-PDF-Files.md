@@ -25,6 +25,22 @@ resultPdf.close()
 print('test3')
 ```
 
+## Merge pdf's
+
+```python
+from PyPDF2 import PdfFileMerger
+
+pdfs = ['PG1.pdf', 'PG2.pdf', 'PG3.pdf', 'PG4.pdf','PG6.pdf','PG7.pdf','PG8.pdf']
+
+merger = PdfFileMerger()
+
+for pdf in pdfs:
+    merger.append(pdf)
+
+merger.write("result.pdf")
+merger.close()
+```
+
 ## Text encoding
 
 ```python

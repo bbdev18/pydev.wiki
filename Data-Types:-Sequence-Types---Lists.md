@@ -41,3 +41,13 @@ And adding values to a list using `append` for example:
 # List comprehension
 
 This is a super useful feature of lists and very pythonic:
+
+```python
+x = [i*2 for i in range(10)]
+print(x)
+```
+
+```python
+[0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+```
+

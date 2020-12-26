@@ -38,3 +38,17 @@ thisdict["year"] = 2020
 
 print(dict_values) #after the change  
 ```
+
+Output
+```
+{'brand': 'Ford', 'model': 'Mustang', 'year': 1964, 'colors': ['red', 'white', 'blue']}
+Ford
+4
+Mustang
+dict_keys(['brand', 'model', 'year', 'colors'])
+dict_keys(['brand', 'model', 'year', 'colors'])
+{'brand': 'Ford', 'model': 'Mustang', 'year': 1964, 'colors': ['red', 'white', 'blue'], 'colors2': 'pink'}
+dict_values(['Ford', 'Mustang', 1964, ['red', 'white', 'blue'], 'pink'])
+dict_values(['Ford', 'Mustang', 2020, ['red', 'white', 'blue'], 'pink'])
+[Finished in 1.8s]
+```

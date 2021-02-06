@@ -2,7 +2,7 @@
 
 So as I mentioned in the repo intro this is a wiki that has all my python code, tinkering, tricks and tips.
 
-The first few pages is a tutorial on using python for the first time. Thereafter, I have a few extra pages
+The first few pages is a tutorial on using python for the first time. Thereafter, I have a few extra pages starting from A1...
 that focus on different topics.
 
 Click on the page links on the left for the relevant pages.

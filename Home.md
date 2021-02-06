@@ -14,7 +14,3 @@ Note this code was developed in the following environment:
 
 Future wikis will have work I have done in Ubuntu and MacOS. As well as different IDE's like pycharm and visual studio code
 
-# Other
-
-# References
-

@@ -1,5 +1,0 @@
-# Introduction
-
-# Tkinter
-
-# Qt5

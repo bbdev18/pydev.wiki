@@ -1,4 +1,4 @@
-# Welcome to the pydev wiki!
+# Welcome to Python On The Go!
 
 So as I mentioned in the repo intro this is a wiki that has all my python code, tinkering, tricks and tips.
 

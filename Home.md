@@ -16,3 +16,6 @@ Future wikis will have work I have done in Ubuntu and MacOS. As well as differen
 
 Note, there are code snippets I have added as appendices starting from A1 to A4.
 
+Let us start with the first lesson:
+[1. Introduction to Python Programming & Environment](https://github.com/bbdev18/pydev/wiki/1.-Introduction-to-Python-Programming-&-Environment)
+

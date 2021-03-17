@@ -1,4 +1,4 @@
-# Welcome to Python To Go!
+# Welcome to Python 2 Go!
 
 So as I mentioned in the repo intro this is a wiki that has all my python code, tinkering, tricks and tips.
 

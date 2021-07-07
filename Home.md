@@ -12,7 +12,7 @@ Note this code was developed in the following environment:
 - Python Version: 3.8.5
 - IDE: CoCalc & Sublime 3.2.2
 
-Future wikis will have work I have done in Ubuntu and MacOS. As well as different IDE's like pycharm and visual studio code
+Future wikis will have work I have done in Ubuntu and MacOS. As well as different IDE's like pycharm, spyder, and visual studio code
 
 Note, there are code snippets I have added as appendices starting from A1 to A4.
 
